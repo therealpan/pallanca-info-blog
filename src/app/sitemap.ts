@@ -43,7 +43,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/demo', changeFrequency: 'monthly', priority: 0.7 },
     { path: '/eu-ai-act-checklist', changeFrequency: 'monthly', priority: 0.7 },
     { path: '/podcast', changeFrequency: 'monthly', priority: 0.6 },
-    { path: '/proposal', changeFrequency: 'yearly', priority: 0.6 },
     { path: '/contact', changeFrequency: 'yearly', priority: 0.6 },
     { path: '/privacy-policy', changeFrequency: 'yearly', priority: 0.2 },
     { path: '/terms-of-service', changeFrequency: 'yearly', priority: 0.2 },
